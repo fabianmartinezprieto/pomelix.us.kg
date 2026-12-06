@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#2a0508"/>
+      <stop offset="65%" stop-color="#0d0d12"/>
+      <stop offset="100%" stop-color="#070709"/>
+    </radialGradient>
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff2e3a"/>
+      <stop offset="55%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <!-- Soundwave crown -->
+  <g fill="#ef4444">
+    <rect x="204" y="84" width="12" height="28" rx="6"/>
+    <rect x="228" y="68" width="12" height="44" rx="6"/>
+    <rect x="252" y="54" width="12" height="58" rx="6"/>
+    <rect x="276" y="68" width="12" height="44" rx="6"/>
+    <rect x="300" y="84" width="12" height="28" rx="6"/>
+  </g>
+  <!-- Headphone arc -->
+  <path d="M132 270 C132 175 190 124 256 124 C322 124 380 175 380 270" fill="none" stroke="#f8fafc" stroke-width="22" stroke-linecap="round"/>
+  <!-- Left & right ear cups -->
+  <rect x="100" y="232" width="44" height="96" rx="22" fill="url(#redGrad)" stroke="#ffffff" stroke-width="6"/>
+  <rect x="368" y="232" width="44" height="96" rx="22" fill="url(#redGrad)" stroke="#ffffff" stroke-width="6"/>
+  <!-- Inner crimson circle -->
+  <circle cx="256" cy="284" r="98" fill="#09090d" stroke="url(#redGrad)" stroke-width="10"/>
+  <!-- Stylized P + play notch -->
+  <path d="M214 220 h58 c32 0 54 20 54 48 c0 28 -22 48 -54 48 h-28 v44 h-30 z M244 246 v44 h26 c16 0 26 -9 26 -22 c0 -13 -10 -22 -26 -22 z" fill="#ffffff"/>
+  <polygon points="244,246 274,268 244,290" fill="#dc2626"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "POMELIX – Tu música, tu mundo",
+  "description": "Plataforma musical y social original para publicar, reproducir, compartir y conectar con artistas y amigos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
